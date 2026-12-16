@@ -16,11 +16,13 @@ Different data types has to be allocated with different sizes. The process of al
 3. Since we have memory address reserved, now any type of data can be stored at that address
 
 Following is the table representing data type size across different system architecture:
-![data type sizes](./images/lab-1.png)
+![alt text](image.png)
+
 
 We have created a program `size.c` to verify the data type sizes in 64 bit architecture (as my device is 64 bit). Following is the output of the program:
 
-![size program output](./images/lab-2.png)
+![alt text](image-1.png)
+
 
 >[!Note]
 > **Question**: Why `sizeof(long)` differ between 32-bit and 64-bit architecture? <br><br>
@@ -31,7 +33,7 @@ We have created a program `size.c` to verify the data type sizes in 64 bit archi
 As we know that when a program is ran, it becomes process and OS sets up private virtual address space just for that process. The address space has 5 different segments i.e. stack, heap, bss, data, and text. Each of them holding different data.
 
 To understand this concept we created a program `segments.c` where we initialized different variable to verify its memory addresses and to determine in which segment does each variable falls.
-
+![alt text](image-2.png)
 
 **Hierarchy of Memory Segment**
 * Highest Memory Address: **`0x16ced2498`** (Stack)
@@ -45,7 +47,6 @@ Let's calculate the address different between the stack address and heap address
 
 
 ## Author
-**Student name**: Phurba Sherpa <br>
-**Module**: Programming & Operating System
+**Student name**: Phurba Sherpa 
 
 
