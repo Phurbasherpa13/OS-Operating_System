@@ -8,7 +8,7 @@ In the directory, we will be understanding how OS keeps track of PIDs and PPIDs,
 2. Analyze about exit codes and its importance.
 3. Map the gap between high level C program and low level OS process management.
 
-# Task 1:
+# Task 1: The Long Running Process
 ## Concept 
 In this lab, we'll understand the concept of PID and practically demonstrate how OS keeps track of process ID and look how it can be seen while process is actually running in the background.
 
